@@ -21,9 +21,9 @@ Open-source tools that make operations simpler, for people and for AI agents.
 **Main products**
 
 - [komando](https://github.com/sgnd/komando): one safe command line for servers, databases, queues, clusters and VPNs. For you and your AI agent.
-- [cops](https://github.com/sgnd/cops): one local DevSecOps scanner. Early, no release yet.
-- [zoyya](https://github.com/sgnd/zoyya): per-program firewall for Mac, Linux and Windows. Design stage.
-- [serv](https://github.com/sgnd/serv): run apps and their data on a blockchain instead of a server. Early.
+- [cops](https://github.com/sgnd/cops): one local DevSecOps scanner.
+- [zoyya](https://github.com/sgnd/zoyya): per-program firewall for Mac, Linux and Windows.
+- [serv](https://github.com/sgnd/serv): run apps and their data on a blockchain instead of a server.
 
 **Second brain**
 
