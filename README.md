@@ -18,11 +18,23 @@ I'm also the founder of [Creatif Studio](https://github.com/creatif-studio) and 
 
 Open-source tools that make operations simpler, for people and for AI agents.
 
+**Main products**
+
 - [komando](https://github.com/sgnd/komando): operate servers, databases, queues, clusters and VPNs from one inventory.
-- [ansibro](https://github.com/sgnd/ansibro): set up servers to run apps with one command, on Docker Swarm or K3s.
-- [brework](https://github.com/sgnd/brework): set up a Mac for Dev and Ops work with one command.
+- [cops](https://github.com/sgnd/cops): one local command line for DevSecOps. In design.
+- [zoyya](https://github.com/sgnd/zoyya): a per-program firewall for macOS, Linux and Windows. Planned.
+- [serv](https://github.com/sgnd/serv): blockchain web services.
+
+**Second brain**
+
 - [2ndBrain](https://github.com/sgnd/2ndBrain): plain-text agent skills for planning, building, testing and shipping a product.
+
+**Other tools**
+
 - [toolips](https://github.com/sgnd/toolips): PDF, image, secret-scan and TLS chores in one small Go binary.
+- [kongkow](https://github.com/sgnd/kongkow): draft once, schedule and post to many social networks from the terminal.
+- [trady](https://github.com/sgnd/trady): turn long recordings into short captioned clips on your own machine.
+- [cuwan](https://github.com/sgnd/cuwan): local-first grid trading CLI.
 
 ## What I share
 
