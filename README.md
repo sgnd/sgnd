@@ -31,10 +31,10 @@ Open-source tools that make operations simpler, for people and for AI agents.
 
 **Other tools**
 
-- [toolips](https://github.com/sgnd/toolips): PDF, image, secret-scan and TLS chores in one small Go binary.
-- [kongkow](https://github.com/sgnd/kongkow): draft once, schedule and post to many social networks from the terminal.
-- [trady](https://github.com/sgnd/trady): turn long recordings into short captioned clips on your own machine.
-- [cuwan](https://github.com/sgnd/cuwan): local-first grid trading CLI.
+- [toolips](https://github.com/sgnd/toolips): everyday file and security chores in one small Go binary. Edit PDFs, resize and convert images, scan for leaked secrets, check TLS certificates.
+- [kongkow](https://github.com/sgnd/kongkow): write a post once, then schedule it to Mastodon, Bluesky, Telegram, Facebook, Instagram, X and LinkedIn from the terminal.
+- [trady](https://github.com/sgnd/trady): turn a long recording into short captioned clips. Whisper and FFmpeg run on your machine, nothing is uploaded.
+- [cuwan](https://github.com/sgnd/cuwan): grid trading from the command line across 100+ CEX and DEX venues. Config and API keys never leave your computer.
 
 ## What I share
 
