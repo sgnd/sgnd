@@ -31,7 +31,7 @@ Open-source tools that make operations simpler, for people and for AI agents.
 
 **Other tools**
 
-- [toolips](https://github.com/sgnd/toolips): the online tool killer. PDF, image and file tools that usually live on websites, in one small binary on your own machine, for you and your AI agent.
+- [toolips](https://github.com/sgnd/toolips): the PDF, image and file tools you usually use on websites, in one small binary on your own machine. For you and your AI agent.
 - [kongkow](https://github.com/sgnd/kongkow): manage your social media, jobs and chats from the terminal. Research, draft once, then schedule and post to Mastodon, Bluesky, Telegram, Facebook, Instagram, X and LinkedIn.
 - [trady](https://github.com/sgnd/trady): content generation on your own machine. Scripts, animation, clips, audio and everything around them, with nothing uploaded.
 - [cuwan](https://github.com/sgnd/cuwan): grid trading from the command line across 100+ CEX and DEX venues. Config and API keys never leave your computer.
