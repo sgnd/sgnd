@@ -30,7 +30,7 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 ### My second brain
 
-- [**2ndBrain](https://github.com/sgnd/2ndBrain)** – A collection of plain-text skills that gives AI assistants reusable context and workflows. Plan, build, test, secure, and ship projects without having to explain the same things over and over.
+- [**2ndBrain**](https://github.com/sgnd/2ndBrain) – A collection of plain-text skills that gives AI assistants reusable context and workflows. Plan, build, test, secure, and ship projects without having to explain the same things over and over.
 
 ### Other tools
 
