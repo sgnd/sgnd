@@ -18,11 +18,23 @@ I'm also the founder of [Creatif Studio](https://github.com/creatif-studio) and 
 
 Open-source tools that make operations simpler, for people and for AI agents.
 
-- [komando](https://github.com/sgnd/komando): operate servers, databases, queues, clusters and VPNs from one inventory.
-- [ansibro](https://github.com/sgnd/ansibro): set up servers to run apps with one command, on Docker Swarm or K3s.
-- [brework](https://github.com/sgnd/brework): set up a Mac for Dev and Ops work with one command.
-- [2ndBrain](https://github.com/sgnd/2ndBrain): plain-text agent skills for planning, building, testing and shipping a product.
-- [toolips](https://github.com/sgnd/toolips): PDF, image, secret-scan and TLS chores in one small Go binary.
+**Main products**
+
+- [komando](https://github.com/sgnd/komando): run servers, databases, queues, clusters and VPNs from one command line. Secrets stay in a vault and dangerous commands stop first, so it is safe for you and your AI agent.
+- [cops](https://github.com/sgnd/cops): one local scanner that finds weaknesses twice. Like an external pentester, it attacks your running app and exposed surface. Like a blue team, it checks your code, secrets and infrastructure from the inside.
+- [zoyya](https://github.com/sgnd/zoyya): a firewall for your own machine. See which program talks to which host, then allow or deny it per program.
+- [serv](https://github.com/sgnd/serv): run an app with its database, cache and storage on a blockchain. No server to keep alive, any node can replace another.
+
+**Second brain**
+
+- [2ndBrain](https://github.com/sgnd/2ndBrain): plain-text skills that carry your context to any AI assistant. Plan, build, test, secure and ship without re-teaching it each time.
+
+**Other tools**
+
+- [toolips](https://github.com/sgnd/toolips): the PDF, image and file tools you usually use on websites, in one small binary on your own machine. For you and your AI agent.
+- [kongkow](https://github.com/sgnd/kongkow): manage your social media, jobs and chats from the terminal. Research, draft once, then schedule and post to Mastodon, Bluesky, Telegram, Facebook, Instagram, X and LinkedIn.
+- [trady](https://github.com/sgnd/trady): content generation on your own machine. Scripts, animation, clips, audio and everything around them, with nothing uploaded.
+- [cuwan](https://github.com/sgnd/cuwan): grid trading from the command line across 100+ CEX and DEX venues. Config and API keys never leave your computer.
 
 ## What I share
 
