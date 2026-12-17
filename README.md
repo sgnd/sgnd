@@ -20,14 +20,14 @@ Open-source tools that make operations simpler, for people and for AI agents.
 
 **Main products**
 
-- [komando](https://github.com/sgnd/komando): one safe command line for servers, databases, queues, clusters and VPNs. For you and your AI agent.
-- [cops](https://github.com/sgnd/cops): one local DevSecOps scanner.
-- [zoyya](https://github.com/sgnd/zoyya): per-program firewall for Mac, Linux and Windows.
-- [serv](https://github.com/sgnd/serv): run apps and their data on a blockchain instead of a server.
+- [komando](https://github.com/sgnd/komando): run servers, databases, queues, clusters and VPNs from one command line. Secrets stay in a vault and dangerous commands stop first, so it is safe for you and your AI agent.
+- [cops](https://github.com/sgnd/cops): one local scanner that finds weaknesses twice. Like an external pentester, it attacks your running app and exposed surface. Like a blue team, it checks your code, secrets and infrastructure from the inside.
+- [zoyya](https://github.com/sgnd/zoyya): a firewall for your own machine. See which program talks to which host, then allow or deny it per program.
+- [serv](https://github.com/sgnd/serv): run an app with its database, cache and storage on a blockchain. No server to keep alive, any node can replace another.
 
 **Second brain**
 
-- [2ndBrain](https://github.com/sgnd/2ndBrain): plain-text agent skills to plan, build, test, secure and ship a product.
+- [2ndBrain](https://github.com/sgnd/2ndBrain): plain-text skills that carry your context to any AI assistant. Plan, build, test, secure and ship without re-teaching it each time.
 
 **Other tools**
 
