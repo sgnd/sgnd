@@ -18,6 +18,10 @@ I'm also the founder of [Creatif Studio](https://github.com/creatif-studio) and 
 
 I enjoy creating open-source tools that solve real-world problems and make everyday technical work easier. I'm particularly interested in building lightweight, local-first tools that work for both humans and AI agents.
 
+### My second brain
+
+- [**2ndBrain**](https://github.com/sgnd/2ndBrain) – A collection of plain-text skills that gives AI assistants reusable context and workflows. Plan, build, test, secure, and ship projects without having to explain the same things over and over.
+
 ### Main projects
 
 - [**komando**](https://github.com/sgnd/komando) – Manage servers, databases, caches, queues, clusters, and VPNs from a single CLI. Built with local-first storage, encrypted credentials, and safety controls for both humans and AI agents.
@@ -26,12 +30,6 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 - [**zoyya**](https://github.com/sgnd/zoyya) – A host-level firewall that gives you visibility and control over application network activity. See which programs connect to which hosts and allow or deny connections individually.
 
-- [**serv**](https://github.com/sgnd/serv) – Exploring decentralized cloud infrastructure built on blockchain technology. The goal is to run applications, databases, caches, queues, and storage across distributed nodes without depending on traditional always-on servers.
-
-### My second brain
-
-- [**2ndBrain**](https://github.com/sgnd/2ndBrain) – A collection of plain-text skills that gives AI assistants reusable context and workflows. Plan, build, test, secure, and ship projects without having to explain the same things over and over.
-
 ### Other tools
 
 - [**toolips**](https://github.com/sgnd/toolips) – PDF, image, and file-processing utilities packed into one lightweight binary. Everything runs locally, without relying on external websites or uploading your files.
@@ -39,6 +37,10 @@ I enjoy creating open-source tools that solve real-world problems and make every
 - [**kongkow**](https://github.com/sgnd/kongkow) – Manage social media, jobs, and conversations from the terminal. Research, create content, and schedule posts across multiple platforms without constantly switching between apps.
 
 - [**trady**](https://github.com/sgnd/trady) – A local-first content creation toolkit for generating scripts, animations, videos, clips, and audio. Create and process content directly on your machine without uploading your files.
+
+### Experiment
+
+- [**serv**](https://github.com/sgnd/serv) – Exploring decentralized cloud infrastructure built on blockchain technology. The goal is to run applications, databases, caches, queues, and storage across distributed nodes without depending on traditional always-on servers.
 
 - [**cuwan**](https://github.com/sgnd/cuwan) – A command-line trading toolkit supporting 100+ CEX and DEX platforms. Manage trading strategies and configurations while keeping your API keys and sensitive data on your own machine.
 
