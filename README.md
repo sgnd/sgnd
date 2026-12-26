@@ -26,7 +26,7 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 - [**Komando**](https://github.com/sgnd/komando) – Manage servers, databases, caches, queues, storage, clusters, and VPNs from a single CLI. Built with an encrypted vault and safety controls for both humans and AI agents.
 
-- [**Cops**](https://github.com/sgnd/cops) – A DevSecOps scanner I'm writing from scratch, without wrapping other scanners. It will check code, secrets, dependencies, and infrastructure from the inside, and test running applications from the outside.
+- [**Cops**](https://github.com/sgnd/cops) – A DevSecOps scanner built from scratch. Its blue team checks code, secrets, dependencies and CI config on your machine; its red team probes a host for exposed services. One list of findings, one pass or fail, no account.
 
 - [**Zoyya**](https://github.com/sgnd/zoyya) – A per-program firewall for people and AI agents. See which program connects where, and allow or block each one by rule. Linux today.
 
