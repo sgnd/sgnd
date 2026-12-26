@@ -40,7 +40,7 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 - [**Ansibro**](https://github.com/sgnd/ansibro) – Set up servers to run apps with one command: Docker Swarm or K3s, online or offline.
 
-- [**brework**](https://github.com/sgnd/brework) – Set up a Mac for Dev and Ops work with one command.
+- [**Brework**](https://github.com/sgnd/brework) – Set up a Mac for Dev and Ops work with one command.
 
 ### Experiment
 
