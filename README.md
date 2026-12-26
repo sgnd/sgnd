@@ -24,25 +24,29 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 ### Main projects
 
-- [**komando**](https://github.com/sgnd/komando) – Manage servers, databases, caches, queues, clusters, and VPNs from a single CLI. Built with local-first storage, encrypted credentials, and safety controls for both humans and AI agents.
+- [**Komando**](https://github.com/sgnd/komando) – Manage servers, databases, caches, queues, storage, clusters, and VPNs from a single CLI. Built with an encrypted vault and safety controls for both humans and AI agents.
 
-- [**cops**](https://github.com/sgnd/cops) – A lightweight security scanner combining offensive and defensive security. It tests running applications from the outside while checking code, secrets, dependencies, and infrastructure from the inside.
+- [**Cops**](https://github.com/sgnd/cops) – A DevSecOps scanner built from scratch. Its blue team checks code, secrets, dependencies and CI config on your machine; its red team probes a host for exposed services. One list of findings, one pass or fail, no account.
 
-- [**zoyya**](https://github.com/sgnd/zoyya) – A host-level firewall that gives you visibility and control over application network activity. See which programs connect to which hosts and allow or deny connections individually.
+- [**Zoyya**](https://github.com/sgnd/zoyya) – A per-program firewall for people and AI agents. See which program connects where, and allow or block each one by rule. Linux today.
 
 ### Other tools
 
-- [**toolips**](https://github.com/sgnd/toolips) – PDF, image, and file-processing utilities packed into one lightweight binary. Everything runs locally, without relying on external websites or uploading your files.
+- [**Toolips**](https://github.com/sgnd/toolips) – PDFs, images, QR codes, checksums, and TLS, HTTP, and DNS checks in one command line. Everything runs locally, without uploading your files.
 
-- [**kongkow**](https://github.com/sgnd/kongkow) – Manage social media, jobs, and conversations from the terminal. Research, create content, and schedule posts across multiple platforms without constantly switching between apps.
+- [**Kongkow**](https://github.com/sgnd/kongkow) – Draft a post once, then schedule and publish it to Telegram, Mastodon, Bluesky, or a folder from the terminal. Your tokens stay on your computer.
 
-- [**trady**](https://github.com/sgnd/trady) – A local-first content creation toolkit for generating scripts, animations, videos, clips, and audio. Create and process content directly on your machine without uploading your files.
+- [**Trady**](https://github.com/sgnd/trady) – Turn long recordings into short captioned clips on your own machine. Whisper writes the captions, FFmpeg cuts the video, and nothing is uploaded.
+
+- [**Ansibro**](https://github.com/sgnd/ansibro) – Set up servers to run apps with one command: Docker Swarm or K3s, online or offline.
+
+- [**Brework**](https://github.com/sgnd/brework) – Set up a Mac for Dev and Ops work with one command.
 
 ### Experiment
 
-- [**serv**](https://github.com/sgnd/serv) – Exploring decentralized cloud infrastructure built on blockchain technology. The goal is to run applications, databases, caches, queues, and storage across distributed nodes without depending on traditional always-on servers.
+- [**Serv**](https://github.com/sgnd/serv) – Exploring decentralized cloud infrastructure built on blockchain technology. The goal is to run applications, databases, caches, queues, and storage from a chain instead of traditional always-on servers. Tested on a local chain so far.
 
-- [**cuwan**](https://github.com/sgnd/cuwan) – A command-line trading toolkit supporting 100+ CEX and DEX platforms. Manage trading strategies and configurations while keeping your API keys and sensitive data on your own machine.
+- [**Cuwan**](https://github.com/sgnd/cuwan) – Grid trading bots you run yourself from one command line: Binance spot and USD-M futures, and Hyperliquid on testnet. Your API keys stay on your own machine.
 
 ## What I share
 
