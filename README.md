@@ -38,10 +38,6 @@ I enjoy creating open-source tools that solve real-world problems and make every
 
 - [**Trady**](https://github.com/sgnd/trady) – Turn long recordings into short captioned clips on your own machine. Whisper writes the captions, FFmpeg cuts the video, and nothing is uploaded.
 
-- [**Ansibro**](https://github.com/sgnd/ansibro) – Set up servers to run apps with one command: Docker Swarm or K3s, online or offline.
-
-- [**Brework**](https://github.com/sgnd/brework) – Set up a Mac for Dev and Ops work with one command.
-
 ### Experiment
 
 - [**Serv**](https://github.com/sgnd/serv) – Exploring decentralized cloud infrastructure built on blockchain technology. The goal is to run applications, databases, caches, queues, and storage from a chain instead of traditional always-on servers. Tested on a local chain so far.
